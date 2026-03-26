@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Black Apex Consultancy</title>
+    <meta name="description" content="Contact The Black Apex Consultancy for premium business strategy and scaling solutions.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%23C6A86B%22>▲</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide/dist/umd/lucide.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Inter', 'sans-serif'] },
+                    colors: { brand: { black: '#0B0B0B', rich: '#111111', gold: '#C6A86B', goldSoft: '#E7D3A3', white: '#F5F5F5', divider: '#1E1E1E' } }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scrollbar-gutter: stable; }
+        [data-lucide] {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+        }
+        #menu-trigger {
+            min-width: 44px;
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        html, body { overflow-x: hidden; width: 100%; margin: 0; padding: 0; }
+        body { background-color: #0B0B0B; color: #F5F5F5; }
+        .font-serif { font-family: 'Playfair Display', serif; text-transform: uppercase; letter-spacing: 0.25em; }
+        .nav-link:hover { color: #C6A86B; }
+        .nav-link { transition: color 0.3s; position: relative; }
+        .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 1px; background: #C6A86B; transition: width 0.3s; }
+        .nav-link:hover::after { width: 100%; }
+    </style>
+</head>
+<body class="font-sans antialiased">
+    <nav class="fixed top-0 left-0 w-full z-50 py-6 px-6 md:px-12 flex items-center justify-between bg-brand-black/90 backdrop-blur-md border-b border-brand-divider">
+        <a href="index.html" class="text-xl md:text-2xl font-serif tracking-[0.3em]">THE BLACK <span class="text-brand-gold">APEX</span></a>
+        <div class="hidden md:flex items-center gap-10">
+            <a href="index.html" class="nav-link text-[10px] uppercase tracking-[0.3em] text-brand-white/70">Home</a>
+            <a href="solutions.html" class="nav-link text-[10px] uppercase tracking-[0.3em] text-brand-white/70">Solutions</a>
+            <a href="about.html" class="nav-link text-[10px] uppercase tracking-[0.3em] text-brand-white/70">About</a>
+            <a href="insights.html" class="nav-link text-[10px] uppercase tracking-[0.3em] text-brand-white/70">Insights</a>
+            <a href="contact.html" class="nav-link text-[10px] uppercase tracking-[0.3em] text-brand-gold">Contact</a>
+            <a href="https://wa.me/919839600646" class="border border-brand-gold text-brand-gold px-6 py-2 text-[10px] uppercase tracking-widest hover:bg-brand-gold hover:text-brand-black transition-all">Inquire</a>
+        </div>
+        <button id="menu-trigger" class="md:hidden text-brand-white">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-brand-black flex flex-col p-8 translate-x-full transition-transform duration-500">
+        <div class="flex justify-end mb-12">
+            <button id="menu-close">
+                <i data-lucide="x" class="w-8 h-8 text-brand-gold"></i>
+            </button>
+        </div>
+        <div class="flex flex-col gap-8">
+            <a href="index.html" class="text-2xl font-serif tracking-widest text-brand-white hover:text-brand-gold menu-link">Home</a>
+            <a href="solutions.html" class="text-2xl font-serif tracking-widest text-brand-white hover:text-brand-gold menu-link">Solutions</a>
+            <a href="about.html" class="text-2xl font-serif tracking-widest text-brand-white hover:text-brand-gold menu-link">About</a>
+            <a href="insights.html" class="text-2xl font-serif tracking-widest text-brand-white hover:text-brand-gold menu-link">Insights</a>
+            <a href="contact.html" class="text-2xl font-serif tracking-widest text-brand-gold menu-link">Contact</a>
+        </div>
+        
+        <!-- Growth Chart Animation in Menu -->
+        <div class="my-16 flex items-end justify-between h-32 gap-2 px-4">
+            <div class="flex-1 bg-gradient-to-t from-brand-gold/5 to-brand-gold/40 border-t border-brand-gold/60 rounded-t-sm h-0 opacity-0 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)]" data-height="40%"></div>
+            <div class="flex-1 bg-gradient-to-t from-brand-gold/5 to-brand-gold/40 border-t border-brand-gold/60 rounded-t-sm h-0 opacity-0 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)]" data-height="60%"></div>
+            <div class="flex-1 bg-gradient-to-t from-brand-gold/5 to-brand-gold/40 border-t border-brand-gold/60 rounded-t-sm h-0 opacity-0 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)]" data-height="45%"></div>
+            <div class="flex-1 bg-gradient-to-t from-brand-gold/5 to-brand-gold/40 border-t border-brand-gold/60 rounded-t-sm h-0 opacity-0 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)]" data-height="75%"></div>
+            <div class="flex-1 bg-gradient-to-t from-brand-gold/5 to-brand-gold/40 border-t border-brand-gold/60 rounded-t-sm h-0 opacity-0 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)]" data-height="65%"></div>
+            <div class="flex-1 bg-gradient-to-t from-brand-gold/5 to-brand-gold/40 border-t border-brand-gold/60 rounded-t-sm h-0 opacity-0 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)]" data-height="90%"></div>
+            <div class="flex-1 bg-gradient-to-t from-brand-gold/5 to-brand-gold/40 border-t border-brand-gold/60 rounded-t-sm h-0 opacity-0 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)]" data-height="80%"></div>
+            <div class="flex-1 bg-gradient-to-t from-brand-gold/5 to-brand-gold/40 border-t border-brand-gold/60 rounded-t-sm h-0 opacity-0 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)]" data-height="100%"></div>
+        </div>
+
+        <div class="mt-auto flex flex-col gap-4">
+            <a href="https://wa.me/919839600646" class="bg-brand-gold text-brand-black py-4 text-center uppercase tracking-widest text-xs font-bold">WhatsApp Us</a>
+        </div>
+    </div>
+
+    <section class="pt-40 pb-24 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20">
+            <div>
+                <h1 class="text-3xl md:text-5xl font-serif mb-8 leading-tight">INITIATE <br> THE <span class="text-brand-gold italic">ASCENT</span></h1>
+                <p class="text-brand-white/60 mb-12 max-w-md text-sm leading-relaxed">Ready to architect your business for the next level? Contact our strategy team for a confidential consultation.</p>
+                <div class="space-y-8">
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest text-brand-white/40 mb-1">Primary Call / WhatsApp</p>
+                        <p class="text-brand-white">+91 9839600646</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest text-brand-white/40 mb-1">Additional Contact</p>
+                        <p class="text-brand-white">+91 630749 6463</p>
+                        <p class="text-brand-white">+91 94513 68275</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest text-brand-white/40 mb-1">Email Us</p>
+                        <p class="text-brand-white">business@theblackapexconsultancy.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-brand-rich p-6 sm:p-10 border border-brand-divider">
+                <form class="space-y-6">
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-brand-white/40">Full Name</label>
+                        <input type="text" name="name" required class="w-full bg-brand-black border border-brand-divider p-4 text-brand-white focus:border-brand-gold outline-none transition-all" placeholder="John Doe">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-brand-white/40">Email Address</label>
+                        <input type="email" name="email" required class="w-full bg-brand-black border border-brand-divider p-4 text-brand-white focus:border-brand-gold outline-none transition-all" placeholder="john@company.com">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-brand-white/40">Company Name</label>
+                        <input type="text" name="company" class="w-full bg-brand-black border border-brand-divider p-4 text-brand-white focus:border-brand-gold outline-none transition-all" placeholder="Acme Corp">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-brand-white/40">Message</label>
+                        <textarea name="message" required rows="4" class="w-full bg-brand-black border border-brand-divider p-4 text-brand-white focus:border-brand-gold outline-none transition-all" placeholder="How can we help you scale?"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-brand-gold text-brand-black py-4 uppercase tracking-widest text-xs font-bold hover:bg-brand-goldSoft transition-all">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 md:px-12 bg-brand-black border-t border-brand-divider text-center">
+        <p class="text-[10px] uppercase tracking-widest text-brand-white/20">© 2026 The Black Apex Consultancy</p>
+    </footer>
+
+    <!-- Bottom Navigation Menu -->
+    <div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[100] w-[90%] max-w-md">
+        <div class="bg-brand-black/80 backdrop-blur-xl border border-brand-gold/20 rounded-full p-2 flex items-center justify-around shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
+            <a href="index.html" class="flex flex-col items-center gap-1 p-2 text-brand-white/60 hover:text-brand-gold transition-colors group" aria-label="Home">
+                <i data-lucide="target" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                <span class="text-[8px] uppercase tracking-widest">Home</span>
+            </a>
+            <a href="https://wa.me/919839600646" class="flex flex-col items-center gap-1 p-2 text-[#25D366] hover:scale-110 transition-transform" aria-label="WhatsApp">
+                <i data-lucide="message-square" class="w-6 h-6"></i>
+                <span class="text-[8px] uppercase tracking-widest text-brand-white/60">WhatsApp</span>
+            </a>
+            <div class="w-12 h-12 bg-brand-gold rounded-full flex items-center justify-center -mt-8 shadow-lg shadow-brand-gold/20 hover:scale-110 transition-transform cursor-pointer group">
+                <a href="contact.html" aria-label="Contact Now">
+                    <i data-lucide="zap" class="w-6 h-6 text-brand-black fill-brand-black"></i>
+                </a>
+            </div>
+            <a href="tel:+919839600646" class="flex flex-col items-center gap-1 p-2 text-brand-gold hover:scale-110 transition-transform" aria-label="Call Us">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+                <span class="text-[8px] uppercase tracking-widest text-brand-white/60">Call</span>
+            </a>
+            <a href="mailto:business@theblackapexconsultancy.com" class="flex flex-col items-center gap-1 p-2 text-brand-white/60 hover:text-brand-gold transition-colors group" aria-label="Email Us">
+                <i data-lucide="mail" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                <span class="text-[8px] uppercase tracking-widest">Email</span>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Ultra-Robust Lucide Icons Initialization
+        const initLucide = () => {
+            try {
+                const lucideObj = window.lucide || (typeof lucide !== 'undefined' ? lucide : null);
+                if (lucideObj && typeof lucideObj.createIcons === 'function') {
+                    lucideObj.createIcons();
+                    console.log('Lucide icons rendered successfully');
+                } else {
+                    console.log('Lucide not found, retrying...');
+                    setTimeout(initLucide, 100);
+                }
+            } catch (e) {
+                console.error('Lucide init error:', e);
+                setTimeout(initLucide, 500);
+            }
+        };
+
+        // Initialize on multiple events
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initLucide);
+        } else {
+            initLucide();
+        }
+        window.addEventListener('load', initLucide);
+        // Immediate attempt
+        initLucide();
+
+        // Mobile Menu Logic
+        const menuTrigger = document.getElementById('menu-trigger');
+        const menuClose = document.getElementById('menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const chartBars = mobileMenu.querySelectorAll('[data-height]');
+        const menuLinks = mobileMenu.querySelectorAll('.menu-link');
+
+        const openMenu = () => {
+            mobileMenu.classList.remove('translate-x-full');
+            document.body.style.overflow = 'hidden';
+            chartBars.forEach((bar, i) => {
+                setTimeout(() => {
+                    bar.style.height = bar.getAttribute('data-height');
+                    bar.style.opacity = '1';
+                }, 400 + (i * 80));
+            });
+        };
+
+        const closeMenu = () => {
+            mobileMenu.classList.add('translate-x-full');
+            document.body.style.overflow = 'unset';
+            chartBars.forEach(bar => {
+                bar.style.height = '0';
+                bar.style.opacity = '0';
+            });
+        };
+
+        if (menuTrigger) menuTrigger.addEventListener('click', openMenu);
+        if (menuClose) menuClose.addEventListener('click', closeMenu);
+        menuLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+        // Final check for Lucide icons
+        initLucide();
+
+        // WhatsApp Form Submission Script
+        document.addEventListener('submit', function(e) {
+            const form = e.target;
+            if (form.tagName === 'FORM') {
+                e.preventDefault();
+                
+                const formData = new FormData(form);
+                const name = formData.get('name') || 'Not provided';
+                const email = formData.get('email') || 'Not provided';
+                const company = formData.get('company') || 'Not provided';
+                const message = formData.get('message') || 'Not provided';
+                
+                const whatsappMessage = `New Website Enquiry\n\nName: ${name}\nEmail: ${email}\nCompany: ${company}\nMessage: ${message}`;
+                const encodedMessage = encodeURIComponent(whatsappMessage);
+                const whatsappUrl = `https://wa.me/919839600646?text=${encodedMessage}`;
+                
+                window.open(whatsappUrl, '_blank');
+                form.reset();
+            }
+        });
+    </script>
+</body>
+</html>
